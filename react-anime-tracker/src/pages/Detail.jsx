@@ -79,7 +79,7 @@ const Detail = () => {
             <p>Score: {animeDetail.score}</p>
             <p>Episodes: {animeDetail.episodes}</p>
             <p>Status: {animeDetail.status}</p>
-            <p>Geners: {animeDetail.genres.map( genre=> genre.name).join(", ")}</p>
+            <p>Genres: {animeDetail.genres.map( genre=> genre.name).join(", ")}</p>
             <br />
             {isInWatchlist ? (
               

@@ -1,5 +1,4 @@
 import React from 'react'
-import SearchBar from './SearchBar'
 import { useContext } from 'react'
 import { WatchlistContext } from '../context/WatchlistContext'
 import { Link } from 'react-router-dom'

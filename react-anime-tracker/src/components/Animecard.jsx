@@ -19,7 +19,7 @@ const AnimeCard = ({ anime, showRemovebutton }) => {
             alt={anime.title}
           />
           <h3 className="font-bold text-xl">
-            {anime.titles.find((item) => item.type === "English")?.title}
+            {anime.titles.find((item) => item.type === "English")?.title || anime.title}
           </h3>
           <br />
           <p>Score: {anime.score}</p>

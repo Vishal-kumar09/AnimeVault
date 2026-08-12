@@ -9,7 +9,7 @@ const WatchlistProvider = ({ children }) => {
 
   const [watchlist, setWatchlist] = useState(() => {
     const saved = localStorage.getItem('watchlist')
-    return saved ? JSON.parse(saved) : []
+    return saved ? JSON.parse(saved) ?? [] : []
       })
 
   useEffect(() => {
