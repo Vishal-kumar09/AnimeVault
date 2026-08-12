@@ -48,18 +48,18 @@ const Detail = () => {
       ) : error ? (
         <p>{error}</p>
       ) : (
-        <div className='flex flex-row m-10 h-180'>
+        <div className='flex flex-col md:flex-row m-10'>
 
-          <div className='w-5/14 flex flex-col justify-center items-center bg-gray-800 rounded-lg'>
+          <div className='w-full md:w-2/5 flex flex-col justify-center items-center bg-gray-800 rounded-lg p-6'>
             <h1 className='text-3xl text-white'>{animeDetail.titles.find(item => item.type === "English")?.title}</h1>
             <br />
 
-            <img src={animeDetail.images.jpg.large_image_url} alt={animeDetail.title} className='rounded-md' />
+            <img src={animeDetail.images.jpg.large_image_url} alt={animeDetail.title} className='rounded-md w-full max-w-sm' />
             
           </div>
 
 
-          <div className='w-9/14 flex flex-col mr-28 mt-4 ml-4'>
+          <div className='w-full md:w-3/5 flex flex-col md:mr-28 mt-4 md:ml-4 text-white'>
 
 
             
@@ -98,18 +98,16 @@ const Detail = () => {
 
       {/* <button onClick={() => navigate(-1)} className='bg-white'>← Back</button> */}
 
-      <div className='font-bold text-white flex flex-col m-12' >
+      <div className='font-bold text-white flex flex-col m-12'>
 
         {animeDetail?.trailer?.embed_url && (
           <iframe
-
             src={animeDetail.trailer.embed_url}
             title="Anime Trailer"
             frameBorder="0"
-            className='h-120 w-200'
-            
-          > </iframe>
-)}
+            className='w-full h-96 md:w-[600px]'
+          ></iframe>
+        )}
       </div>
         
 
